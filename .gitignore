@@ -1,0 +1,7 @@
+cat > .gitignore << 'EOF'
+# Игнорируем мусор и временные файлы
+tmp/
+*_old
+*_backup
+Thumbs.db
+DS_Store
